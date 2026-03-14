@@ -1,0 +1,10 @@
+build/
+out/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.vcxproj*
+*.sln
+.vs/
